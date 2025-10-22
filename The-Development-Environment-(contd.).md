@@ -30,4 +30,4 @@ After adding these two .dll files as references, your `Dependencies/Assemblies` 
 
 ![dependency directory](https://i.imgur.com/ll0YJ08.png)
 
-You're now ready to write some code! You can move on to the next steps.
+You're now ready to write some code! You can move on to [Creating a Basic Mod](https://github.com/EBro912/OmoriSandbox/wiki/Creating-a-Basic-Mod).
