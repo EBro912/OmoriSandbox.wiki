@@ -3,7 +3,7 @@ Now that we have the dependencies imported, we can make our mod class inherit th
 
 ### Required Mod code
 
-We can add `using`s for two namespaces `OmoriSandbox.Modding` and `Godot` to allow our class to implement the `Mod` base class, as well as utilize methods from the Godot engine itself. The `Mod` base class has a required function that we need to implement, which is `OnLoad`, which is called by OmoriSandbox once when it first loads your mod.
+We can add `using`s for two namespaces `OmoriSandbox.Modding` and `Godot` to allow our class to implement the `Mod` base class, as well as utilize methods from the Godot engine itself. The `Mod` base class has a required function that we need to implement; `OnLoad`, which is called by OmoriSandbox once when it first loads your mod.
 
 With a bit of code, we can output a simple message to the console via the Godot logger:
 
