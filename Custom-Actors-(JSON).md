@@ -20,7 +20,7 @@ The following five fields are all JSON arrays, with each index of the array pert
 - `realWorld`: A `true`/`false` value denoting if this actor is considered a "real world" actor.
 
 ### File Structure
-A valid file structure of a custom actor can be found below, starting from the root folder of the mod.
+A valid file structure of a custom actor can be found below, starting from the root folder of the mod. All custom actor folders must be placed in a parent folder called `actors`.
 ```
 MyMod
 |  actors
