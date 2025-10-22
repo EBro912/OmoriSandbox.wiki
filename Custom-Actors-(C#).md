@@ -68,9 +68,11 @@ namespace OmoriSandboxSampleMod
 
         public override bool IsRealWorld => false;
     }
-}```
+}
+```
 
 You can then register the modded actor in your `OnLoad` method:
+
 ```
 public override void OnLoad() {
      RegisterPartyMember<Tony>("Tony");
