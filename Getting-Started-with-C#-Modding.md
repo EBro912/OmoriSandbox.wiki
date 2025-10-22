@@ -17,4 +17,4 @@ When you first open Visual Studio, click **Create a new project**, then find the
 
 Click "Next", and choose a name and location for the development files to go. After filling out the fields clicking "Next" again, ensure the `Framework` dropdown is set to `.NET 8 (Long Term support)`. If you do not see this option, make sure you have .NET 8 installed as described above.
 
-Finally, you can click "Create" and your new project will be created! You can now continue onto the [Environment Setup](https://github.com/EBro912/OmoriSandbox/wiki/Getting-Started-with-C%23-Modding#setting-up-the-development-environment).
+Finally, you can click "Create" and your new project will be created! You can now continue on with the [Environment Setup](https://github.com/EBro912/OmoriSandbox/wiki/The-Development-Environment-(contd.)).
