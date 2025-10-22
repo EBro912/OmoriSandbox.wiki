@@ -3,12 +3,12 @@ The first step of creating any mod for OmoriSandbox is creating the `mod.json` f
 
 ### File Contents
 
-`id` (Required): The unique identifer of your mod. Can be any value, but must be a *globally unique* value.
-`name` (Required): The name of your mod.
-`description` (Required): A short description of what your mod does. Excessively long values will be cut off in the in-game mod list.
-`author` (Required): The author or authors of the mod.
-`version` (Required): The [Semantic Version](https://semver.org/) of your mod, in the format of `X.Y.Z`. (e.g. `1.0.0`)
-`icon` (Optional): The path to an icon used for your mod in the mod list. This file can be named anything, but must be in `.png` format. If you leave this empty, a default icon will be given to your mod.
+- `id` (Required): The unique identifer of your mod. Can be any value, but must be a *globally unique* value.
+- `name` (Required): The name of your mod.
+- `description` (Required): A short description of what your mod does. Excessively long values will be cut off in the in-game mod list.
+- `author` (Required): The author or authors of the mod.
+- `version` (Required): The [Semantic Version](https://semver.org/) of your mod, in the format of `X.Y.Z`. (e.g. `1.0.0`)
+- `icon` (Optional): The path to an icon used for your mod in the mod list. This file can be named anything, but must be in `.png` format. If you leave this empty, a default icon will be given to your mod.
 
 ### Example File
 An example working `mod.json` file can be found below:
