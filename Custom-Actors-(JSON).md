@@ -28,6 +28,7 @@ MyMod
 |      my_actor.json
 |      my_actor_atlas.png
 |  mod.json
+```
 
 ### Example JSON
 A shortened example JSON of a valid actor can be found below, with a max level of 5.
