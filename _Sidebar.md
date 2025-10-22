@@ -13,3 +13,8 @@
 - [Custom Enemies (JSON)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Enemies-(JSON))
 
 ### C# Modding
+- [Getting Started](https://github.com/EBro912/OmoriSandbox/wiki/Getting-Started-with-C%23-Modding)
+- [Environment Setup](https://github.com/EBro912/OmoriSandbox/wiki/Getting-Started-with-C%23-Modding#setting-up-the-development-environment)
+- [Environment Setup (contd.)](https://github.com/EBro912/OmoriSandbox/wiki/The-Development-Environment-(contd.))
+- [Creating a Basic Mod](https://github.com/EBro912/OmoriSandbox/wiki/Creating-a-Basic-Mod)
+- [Building and Loading](https://github.com/EBro912/OmoriSandbox/wiki/Creating-a-Basic-Mod#building-your-mod)
