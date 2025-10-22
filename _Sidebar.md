@@ -18,3 +18,7 @@
 - [Environment Setup (contd.)](https://github.com/EBro912/OmoriSandbox/wiki/The-Development-Environment-(contd.))
 - [Creating a Basic Mod](https://github.com/EBro912/OmoriSandbox/wiki/Creating-a-Basic-Mod)
 - [Building and Loading](https://github.com/EBro912/OmoriSandbox/wiki/Creating-a-Basic-Mod#building-your-mod)
+
+### C# Documentation
+- [Registering Custom Content](https://github.com/EBro912/OmoriSandbox/wiki/The-Base-Mod-Class)
+- [Custom Actors (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Actors-(C%23))
