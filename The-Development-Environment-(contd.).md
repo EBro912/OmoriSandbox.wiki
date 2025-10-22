@@ -18,7 +18,7 @@ namespace TestProject
 ```
 
 ### Importing Dependencies
-The next step is to import the "dependecies" that the mod will use. Heading back over to the right-hand file viewer, right-click on `Dependencies` and click `Add Project Reference...`.
+The next step is to import the "dependencies" that the mod will use. Heading back over to the right-hand file viewer, right-click on `Dependencies` and click `Add Project Reference...`.
 
 ![Add project reference](https://i.imgur.com/z4VY1lN.png)
 
