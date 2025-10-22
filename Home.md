@@ -1,4 +1,4 @@
-Welcome to the OmoriSandbox wiki! Here you can mainly find tutorials on how to create your own mods for the sandbox, including simple JSON driven modding to advanced C# driven modding.
+Welcome to the OmoriSandbox wiki! Here you can mainly find tutorials on how to create your own mods for the sandbox, ranging from simple file/JSON driven modding to advanced C# driven modding.
 
 ## About OmoriSandbox Modding
 The current modding capabilites of OmoriSandbox can currently be split into two possible methods of creating mods. Note that the two of these can be combined into one single "mod", so your mod can (and usually will) use both types of modding. After choosing the type of mod you'd like to create, head on over to the **Getting Started** page to begin creating your mod.
