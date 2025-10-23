@@ -29,7 +29,7 @@
 - [Custom Skills (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Skills-(C%23))
 - [Custom Charms/Weapons (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Charms-Weapons-(C%23))
 
-## C# Documentation
+### C# Documentation
 - [Playing Audio](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Audio)
 - [Playing Animations](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Animations)
 - [Writing to the Battle Log](https://github.com/EBro912/OmoriSandbox/wiki/Writing-BattleLog-Messages)
