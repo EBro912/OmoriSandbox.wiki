@@ -21,4 +21,7 @@
 
 ### C# Documentation
 - [Registering Custom Content](https://github.com/EBro912/OmoriSandbox/wiki/The-Base-Mod-Class)
+- [Playing Audio](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Audio)
+- [Playing Animations](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Animations)
 - [Custom Actors (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Actors-(C%23))
+- [Custom Enemies (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Enemies-(C%23))
