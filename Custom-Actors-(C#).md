@@ -6,7 +6,7 @@ All modded actors must inherit the `PartyMember` class, which is the base class 
 
 The PartyMember class has some required variable overrides that must be overridden in order for the actor to be considered valid, quite similar to the JSON structure:
 
-- `Name` string: The name of your actor. This is how it will be shown in the in-game editor.
+- `Name` string: The name of your actor.
 - `Animation` SpriteFrames: A Godot SpriteFrames object containing all of the animations for the actor. It is highly recommended you use the SpriteFramesBuilder in order to build your actor's animations.
 - `HPTree` int[]: The actor's Max HP stat at each level.
 - `JuiceTree` int[]: The actor's Max Juice stat at each level.
