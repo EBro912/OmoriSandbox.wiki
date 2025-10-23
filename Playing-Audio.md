@@ -6,7 +6,7 @@ The `AudioManager` handles playing BGM and SFX. You can access the following met
    - Plays the provided SFX `name` at the given `pitch` and `volume`, which both default to `1`.
 
 ### BGM
-- `void PlayBGM(string)
+- `void PlayBGM(string)`
    - Plays the provided BGM `name`. If BGM is already playing, the new BGM will override it.
 
 - `void StopBGM()`
