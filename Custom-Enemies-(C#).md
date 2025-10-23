@@ -7,7 +7,7 @@ All modded enemies must inherit the `Enemy` class, which is the base class used 
 The Enemy class has some required variable overrides that must be overridden in order for the enemy to be considered valid:
 
 - `Name` string: The name of your enemy.
-- `Animation` SpriteFrames: A Godot SpriteFrames object containing all of the animations for the enemy. It is highly recommended you use the SpriteFramesBuilder in order to build your enemy's animations.
+- `Animation` SpriteFrames: A Godot SpriteFrames object containing all of the animations for the enemy. It is highly recommended you use the [SpriteFramesBuilder](https://github.com/EBro912/OmoriSandbox/wiki/SpriteFramesBuilder) in order to build your enemy's animations.
 - `Stats` Stats: A Stats struct containing all of the enemy's stats in a neat bundle. Follows the same order as normal (HP, Juice, ATK, etc.)
 - `EquippedSkills` string[]: A list of skills that the enemy has equipped.
 - `bool IsStateValid(string)`: While this method is optional for actors, it is required for enemies as many boss implementations rely on this method. Can simply return `true` for any state you want the enemy to be able to have. Must have at least `neutral` and `toast`.
@@ -48,3 +48,9 @@ In lieu of pasting code directly here, linked are some good examples of how to i
 - Basic Boss: [Boss](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Boss.cs)
 - Boss with Custom Behavior: [Mutantheart](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Mutantheart.cs)
 - Boss with Custom States: [Sweetheart](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Sweetheart.cs)
+
+You can then register your custom enemy in your `OnLoad()` method:
+```
+public override void OnLoad() {
+     RegisterEnemy<MyEnemy>("MyEnemy");
+}
