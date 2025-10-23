@@ -44,7 +44,7 @@ The Enemy class also provides optional override methods to further customize you
 ### Examples
 In lieu of pasting code directly here, linked are some good examples of how to implement basic enemies up to fully custom bosses based off of vanilla Omori enemies. Note that these implementations use premade SpriteFrames and do not utilize the SpriteFramesBuilder.
 
-Basic Enemy: [LostSproutMole](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/LostSproutMole.cs)
-Basic Boss: [Boss](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Boss.cs)
-Boss with Custom Behavior: [Mutantheart](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Mutantheart.cs)
-Boss with Custom States: [Sweetheart](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Sweetheart.cs)
+- Basic Enemy: [LostSproutMole](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/LostSproutMole.cs)
+- Basic Boss: [Boss](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Boss.cs)
+- Boss with Custom Behavior: [Mutantheart](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Mutantheart.cs)
+- Boss with Custom States: [Sweetheart](https://github.com/EBro912/OmoriSandbox/blob/master/scripts/enemy/Sweetheart.cs)
