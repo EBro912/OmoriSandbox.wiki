@@ -3,6 +3,8 @@ Welcome to the OmoriSandbox wiki! Here you can mainly find tutorials on how to c
 ## About OmoriSandbox Modding
 The current modding capabilites of OmoriSandbox can currently be split into two possible methods of creating mods. Note that the two of these can be combined into one single "mod", so your mod can (and usually will) use both types of modding. After choosing the type of mod you'd like to create, head on over to the **Getting Started** page to begin creating your mod.
 
+Documentation is also available for both types of modding, split up by section. If you opt for C# modding, while most methods are documented in this wiki, Intellisense documentation is readily available for all methods available to you in your mod.
+
 ### JSON/Direct File Modding
 - Simple modding through JSON files or direct files. No coding required.
 - Allows the addition of custom BGM, SFX, and Battlebacks, as well as basic Actors and Enemies.
