@@ -1,5 +1,5 @@
 # Direct File Modding
-File modding is the simplest form of modding in OmoriSandbox, and requires no coding or writing of JSON files. Note that replacing/overriding vanilla files is not supported, and this method of modding only allows *adding* new content. You are limited to adding the following via this method:
+File modding is the simplest form of modding in OmoriSandbox, and requires no coding or writing of JSON files, besides the `mod.json`. Note that replacing/overriding vanilla files is not supported, and this method of modding only allows *adding* new content. You are limited to adding the following via this method:
 
 ### Battlebacks
 Custom battlebacks must be in `.png` format. It is highly recommended your battlebacks be as close to `640x480` pixels as possible, or parts of your battleback may be cut off or stretched in order to fill the entire battleback. Custom battlebacks must be placed in a folder called `battlebacks` in your mod's root directory.
