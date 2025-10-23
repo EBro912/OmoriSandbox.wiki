@@ -1,6 +1,4 @@
 # Creating Custom Actors in C#
-Note: This tutorial will be using the example mod detailed in the [C# Tutorial](https://github.com/EBro912/OmoriSandbox/wiki/Getting-Started-with-C%23-Modding).
-
 Creating an actor in a C# is actually quite similar to creating on in JSON, with a couple of differences. It's highly recommended you place each of your modded actors into their own `.cs` file. This tutorial will be using `Tony.cs` as an example.
 
 ### Creating a PartyMember
