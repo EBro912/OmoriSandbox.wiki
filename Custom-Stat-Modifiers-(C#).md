@@ -68,5 +68,6 @@ public override void OnLoad() {
      RegisterStatModifier("MyModifier", () => new StatModifier(new StatBonus(StatType.LCK, 2f), new StatBonus(StatType.SPD, 1.25f), new StatBonus(StatType.HIT, -10));
      RegisterStatModifier("MyTierModifier", () => new TierStatModifier(6, new StatBonus(StatType.ATK, 1.1f), new StatBonus(StatType.ATK, 1.25f), new StatBonus(StatType.ATK, 1.5f)).WithMessages("ATTACK rose!", "ATTACK cannot go\nany higher!"));
      // if your stat modifier uses a custom class, simply call the constructor
-     RegisterStatModifier("MyCustomGuard", () => new GuardStatModifier());
+     // here we can use the base StatModifier constructor to make our Guard last for 1 turn
+     RegisterStatModifier("MyCustomGuard", () => new GuardStatModifier(1));
 }
