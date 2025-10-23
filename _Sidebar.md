@@ -28,6 +28,7 @@
 - [Custom Enemies (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Enemies-(C%23))
 - [Custom Skills (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Skills-(C%23))
 - [Custom Charms/Weapons (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Charms-Weapons-(C%23))
+- [Custom Stat Modifiers/States (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Stat-Modifiers-(C%23))
 
 ### C# Documentation
 - [Playing Audio](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Audio)
