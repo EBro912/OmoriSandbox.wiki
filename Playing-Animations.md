@@ -1,5 +1,5 @@
 # Playing Animations
-The `AnimationManager` handles playing any vanilla OMORI animations in battle, as well as other things like screen shake and certain skills' special animations. You can access the following methods by using the `AnimationManager.Instance` accessor. Note that the animations use the base game animation IDs. If you have a decompiled copy of OMORI, you can find these IDs in the `data/Animations.json` file or by opening the project in RPGMaker and using the in-game animation viewer. OmoriSandbox currently does not provide a way of previewing or findings animation IDs.
+The `AnimationManager` handles playing any vanilla OMORI animations in battle, as well as other things like screen shake and certain skills' special animations. You can access the following methods by using the `AnimationManager.Instance` accessor. Note that the animations use the base game animation IDs. If you have a decompiled copy of OMORI, you can find these IDs in the `data/Animations.json` file or by opening the project in RPGMaker and using the in-game animation viewer and database. OmoriSandbox currently does not provide a way of previewing or finding animation IDs.
 
 ### Basic Animations
 - `void PlayAnimation(int, Actor, bool)`
