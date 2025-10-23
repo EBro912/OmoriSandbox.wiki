@@ -23,6 +23,7 @@
 
 ### C# Documentation
 - [Registering Custom Content](https://github.com/EBro912/OmoriSandbox/wiki/The-Base-Mod-Class)
+- [SpriteFramesBuilder](https://github.com/EBro912/OmoriSandbox/wiki/SpriteFramesBuilder)
 - [Playing Audio](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Audio)
 - [Playing Animations](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Animations)
 - [Custom Actors (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Actors-(C%23))
