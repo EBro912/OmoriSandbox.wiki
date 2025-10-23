@@ -65,7 +65,9 @@ public sealed class GuardStatModifier : StatModifier
 Registering stat modifiers is a little different as each one is passed in as an anonymous function in order to create a new instance of the StatModifier every time it is applied to an actor. Nonetheless, the registering process is still pretty straightforward in the `OnLoad()` method:
 ```
 public override void OnLoad() {
+     // regular stat modifier provides all bonuses at once
      RegisterStatModifier("MyModifier", () => new StatModifier(new StatBonus(StatType.LCK, 2f), new StatBonus(StatType.SPD, 1.25f), new StatBonus(StatType.HIT, -10));
+     // tier stat modifier provides the bonus matching the current tier
      RegisterStatModifier("MyTierModifier", () => new TierStatModifier(6, new StatBonus(StatType.ATK, 1.1f), new StatBonus(StatType.ATK, 1.25f), new StatBonus(StatType.ATK, 1.5f)).WithMessages("ATTACK rose!", "ATTACK cannot go\nany higher!"));
      // if your stat modifier uses a custom class, simply call the constructor
      // here we can use the base StatModifier constructor to make our Guard last for 1 turn
