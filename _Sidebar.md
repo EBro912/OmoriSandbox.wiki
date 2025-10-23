@@ -9,6 +9,8 @@
 - [SFX](https://github.com/EBro912/OmoriSandbox/wiki/Direct-File-Modding#sfx)
 
 ### JSON Modding
+- [Getting Started](https://github.com/EBro912/OmoriSandbox/wiki/JSON-Modding)
+- [Atlases](https://github.com/EBro912/OmoriSandbox/wiki/JSON-Modding#atlases)
 - [Custom Actors (JSON)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Actors-(JSON))
 - [Custom Enemies (JSON)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Enemies-(JSON))
 
