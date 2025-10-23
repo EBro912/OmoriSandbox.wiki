@@ -26,5 +26,7 @@
 - [SpriteFramesBuilder](https://github.com/EBro912/OmoriSandbox/wiki/SpriteFramesBuilder)
 - [Playing Audio](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Audio)
 - [Playing Animations](https://github.com/EBro912/OmoriSandbox/wiki/Playing-Animations)
+- [Writing to the Battle Log](https://github.com/EBro912/OmoriSandbox/wiki/Writing-BattleLog-Messages)
+- [Displaying Dialogue](https://github.com/EBro912/OmoriSandbox/wiki/Displaying-Dialogue)
 - [Custom Actors (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Actors-(C%23))
 - [Custom Enemies (C#)](https://github.com/EBro912/OmoriSandbox/wiki/Custom-Enemies-(C%23))
