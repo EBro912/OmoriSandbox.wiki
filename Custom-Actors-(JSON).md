@@ -1,7 +1,7 @@
 # Creating Custom Actors in JSON
 Custom Actor JSON is split up into the following fields. All fields are **required** and leaving any of the following fields blank will cause your custom actor to not be loaded.
 
-- `name`: The name of your actor. This is how it will be shown in the in-game editor.
+- `name`: The name of your actor.
 - `atlas`: The file path to the actor's atlas (spritesheet). It is recommended you read about [OmoriSandbox Atlases](https://github.com/EBro912/OmoriSandbox/wiki/JSON-Modding#atlases) if you have not already.
 - `animation`: A JSON array containing each emotion's animation. All actors MUST at least have animations for `neutral`, `hurt`, `toast`, and `victory`, all other emotion animations are optional. Each animation entry contains the following fields:
    - `emotion`: The emotion that this animation applies to.
