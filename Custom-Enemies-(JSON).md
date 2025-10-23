@@ -1,7 +1,7 @@
 # Creating Custom Enemies in JSON
 Custom enemy JSON is similar to Custom actor JSON, with a few differences. Again, all fields are **required** and leaving any of the following fields blank will cause your custom enemy to not be loaded.
 
-- `name`: The name of your actor. This is how it will be shown in the in-game editor.
+- `name`: The name of your actor.
 - `atlas`: The file path to the enemy's atlas (spritesheet). It is recommended you read about [OmoriSandbox Atlases](https://github.com/EBro912/OmoriSandbox/wiki/JSON-Modding#atlases) if you have not already.
 - `width`: The width, in pixels, of each "frame" of animation in the atlas.
 - `height`: The height, in pixels, of each "frame" of animation in the atlas.
