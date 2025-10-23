@@ -7,7 +7,7 @@ All modded actors must inherit the `PartyMember` class, which is the base class 
 The PartyMember class has some required variable overrides that must be overridden in order for the actor to be considered valid, quite similar to the JSON structure:
 
 - `Name` string: The name of your actor.
-- `Animation` SpriteFrames: A Godot SpriteFrames object containing all of the animations for the actor. It is highly recommended you use the SpriteFramesBuilder in order to build your actor's animations.
+- `Animation` SpriteFrames: A Godot SpriteFrames object containing all of the animations for the actor. It is highly recommended you use the [SpriteFramesBuilder](https://github.com/EBro912/OmoriSandbox/wiki/SpriteFramesBuilder) in order to build your actor's animations.
 - `HPTree` int[]: The actor's Max HP stat at each level.
 - `JuiceTree` int[]: The actor's Max Juice stat at each level.
 - `ATKTree` int[]: The actor's ATK stat at each level.
@@ -30,7 +30,7 @@ The PartyMember class also provides optional override methods to further customi
    - An awaitable task fired when the battle ends. The provided `bool` will be `true` if the party wins, and `false` if the enemies win.
 
 ### Example Tony.cs
-An example modded actor `Tony` can be found below, utilizing the `SpriteFramesBuilder` in order to build the animations.
+An example modded actor `Tony` can be found below, utilizing the [SpriteFramesBuilder](https://github.com/EBro912/OmoriSandbox/wiki/SpriteFramesBuilder) in order to build the animations.
 
 ```
 using Godot;
