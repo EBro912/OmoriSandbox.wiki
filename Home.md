@@ -11,6 +11,8 @@ Documentation is also available for both types of modding, split up by section. 
 - Cannot create custom skills, items, or unique actor/enemy behavior. Any JSON created actors and enemies must use existing skills and enemies use basic OMORI style battle AI.
 - Easy to setup and create.
 
+### Examples
+Examples of both JSON and C# mods are available in the [examples](https://github.com/EBro912/OmoriSandbox/tree/master/examples) folder of the repository.
 ### C# .DLL Modding
 - Advanced modding through C# code compiled into a .dll.
 - Allows direct access to the game, which enables full customization of Actors, Enemies, Skills, Items, and other behavior.
