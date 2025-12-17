@@ -13,7 +13,7 @@ Unlike actors and enemies, custom Skills are created via constructor instead of 
 - `goesFirst` bool: If `true, the skill will go before any other character's skills. Defaults to `false`.
 
 ### Examples
-The following is an example of a skill that has a single-target and a multi-target, using Omori's basic attack and skills as an example:
+The following is an example of a skill that has a single-target and a multi-target, using Omori's basic attack and skills as an example. Note the use of `targets` instead of `target` in Hack Away, as skills that have multiple targets will pass in a `IReadOnlyList<Actor>`.:
 
 ```
 new Skill(
@@ -36,26 +36,27 @@ new Skill(
 			description: "Attacks 3 times, hitting random foes.\nCost: 30",
 			target: SkillTarget.AllEnemies,
 			cost: 30,
-			effect: async (self, target) =>
+			effect: async (self, targets) =>
 			{
-				await AnimationManager.Instance.WaitForScreenAnimation(6, true);
-				BattleLogManager.Instance.QueueMessage(self, target, "[actor] slashes wildly!");
-				List<Enemy> allEnemies = BattleManager.Instance.GetAllEnemies();
-				List<Enemy> targets = [];
+				await AnimationManager.Instance.WaitForScreenAnimation(6, targets[0] is Enemy);
+				BattleLogManager.Instance.QueueMessage(self, "[actor] slashes wildly!");
+				List<Actor> randomTargets = [];
 				for (int i = 0; i < 3; i++)
 				{
-					targets.Add(allEnemies[GameManager.Instance.Random.RandiRange(0, allEnemies.Count - 1)]);
+					randomTargets.Add(targets[GameManager.Instance.Random.RandiRange(0, targets.Count - 1)]);
 				}
-				foreach (Enemy enemy in targets)
+				foreach (Actor enemy in randomTargets)
 				{
-// Important note: for multi-target attacks, the `target` value is `null`. Make sure to use the value from the for-loop if you are targeting multiple enemies
-					BattleManager.Instance.Damage(self, enemy, () =>
+					Actor target = enemy;
+					if (target.CurrentHP == 0)
+						target = randomTargets.FirstOrDefault(x => x.CurrentHP > 0, target);
+					BattleManager.Instance.Damage(self, target, () =>
 					{
-						if (self.CurrentState == "angry" || self.CurrentState == "enraged" || self.CurrentState == "furious")
+						if (self.CurrentState is "angry" or "enraged" or "furious")
 						{
-							return self.CurrentStats.ATK * 2.25f - enemy.CurrentStats.DEF;
+							return self.CurrentStats.ATK * 2.25f - target.CurrentStats.DEF;
 						}
-						return self.CurrentStats.ATK * 2f - enemy.CurrentStats.DEF;
+						return self.CurrentStats.ATK * 2f - target.CurrentStats.DEF;
 					}, false);
 				}
 			}
