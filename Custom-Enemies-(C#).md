@@ -20,8 +20,19 @@ The Enemy class has some helper methods to make methods like `ProcessAI()` easie
    - Returns a number between 0 and 100 (inclusive). Useful for shorthanding skill logic.
 
 - `PartyMember SelectTarget()`
-   - Returns a `PartyMember` that your enemy can target for attacks. This method can also be overriden if you want custom targeting behavior.
+   - Returns a `PartyMember` that your enemy can target for skills. This method can also be overridden if you want custom targeting behavior.
 
+- `IReadOnlyList<PartyMember> SelectTargets(int)`
+   - Returns X amount of random `PartyMember`s that your enemy can target for skills. This method can also be overridden if you want custom targeting behavior.
+
+- `IReadOnlyList<PartyMember> SelectAllTargets()`
+   - Returns all `PartyMember`s that your enemy can target for skills. This method can also be overridden if you want custom targeting behavior.
+
+- `Enemy SelectEnemy()`
+   - Returns an `Enemy` that your enemy can target for skills. This method can also be overridden if you want custom targeting behavior.
+
+- `IReadOnlyList<Enemy> SelectAllEnemies()`
+   - Returns all `Enemy`s that your enemy can target for skills. This method can also be overridden if you want custom targeting behavior.
 
 ### Optional Overrides
 The Enemy class also provides optional override methods to further customize your enemy.
