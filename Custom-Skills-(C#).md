@@ -10,10 +10,10 @@ Unlike actors and enemies, custom Skills are created via constructor instead of 
 
 ### Optional Arguments
 - `hidden` bool: If `true`, the skill will be hidden in the skill menu. Defaults to `false`.
-- `goesFirst` bool: If `true, the skill will go before any other character's skills. Defaults to `false`.
+- `goesFirst` bool: If `true`, the skill will go before any other character's skills. Defaults to `false`.
 
 ### Examples
-The following is an example of a skill that has a single-target and a multi-target, using Omori's basic attack and skills as an example. Note the use of `targets` instead of `target` in Hack Away, as skills that have multiple targets will pass in a `IReadOnlyList<Actor>`.:
+The following is an example of a skill that has a single-target and a multi-target, using Omori's basic attack and skills as an example. Note the use of `targets` instead of `target` in Hack Away, as skills that have multiple targets will pass in a `IReadOnlyList<Actor>`:
 
 ```
 new Skill(
